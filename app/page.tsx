@@ -1,17 +1,11 @@
-'use client';
-
-import {useState} from 'react';
-import AccessibleModal from '@/components/AccessibleModal';
+import Link from "next/link";
 
 export default function Home() {
-  const [open, setOpen] = useState(false);
-
-  return (
-    <div>
-      <button onClick={() => setOpen(true)} className="text-black">
-        Open
-      </button>
-      <AccessibleModal isOpen={open} onClose={() => setOpen(false)} />
+  return (  
+    <div className="h-screen flex justify-center items-center">
+      <Link href="/frontend-ux" className="border bg-orange-500 py-2 px-4 text-white font-semibold">
+        FrontendUx Documentation
+      </Link>
     </div>
   );
 }
